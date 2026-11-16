@@ -17,10 +17,39 @@ This project focuses on analyzing store sales data using Power BI to evaluate ov
 * **Youssef Emad Mohamed** - Exploratory Data Analysis & Scripting (Python)
 * **Abdullah mahmoud mohamed** - Advanced Reporting & Insights (Tableau)
 
+## Work Plan
+
+```mermaid
+graph LR
+    A[Raw Data] --> B[Power BI]
+    A --> C[Excel]
+    C -->|Cleaned Data| D[Python]
+    D --> E[SQL]
+    E --> F[Tableau]
+```
+
+* **Phase 1 (Data Ingestion & Direct BI):** Importing the raw dataset directly into **Power BI** for initial modeling and dashboard building.
+* **Phase 2 (Data Cleaning):** Processing the raw data in **Excel** to handle missing values and generate the **Cleaned Data** file.
+* **Phase 3 (Exploratory Analysis):** Using **Python** on the cleaned data to uncover deeper statistical patterns and trends.
+* **Phase 4 (Database Querying):** Importing the processed data into **SQL** to run validation queries and extract key metrics.
+* **Phase 5 (Final Visualization):** Building supplementary visual reports in **Tableau** to finalize project insights.
+*
+
+## Key Performance Indicators (KPIs)
+* **Total Sales & Revenue:** Measuring overall store income across all regions.
+* **Total Profit & Profit Margin:** Evaluating net profitability per product category.
+* **Order Volume & Quantity Sold:** Tracking customer demand and product movement.
+* **Sales Growth (YoY / MoM):** Monitoring performance changes over time.
+
+## Project Files
+* `Superstore Sales Dataset.csv` - The main raw dataset used for analysis.
+* `README.md` - Complete project documentation, team roles, and work plan.
+*
+
 ## Project Supervisor
 * **Supervisor name:[Fatimah Farouk]**
 
 
 
 ## Project Links
-* **Google Drive Folder:**https://drive.google.com/file/d/1R9J4Ekl2mwr6RyVJeNJp7DwZRVoymMvL/view?usp=sharing
+* **https://drive.google.com/drive/folders/1KzzfqLzCiNnRg_3AiRhJXUTZ74wCnGRS?usp=sharing
