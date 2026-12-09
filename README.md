@@ -43,7 +43,6 @@ graph LR
 * **Sales Growth (YoY / MoM):** Monitoring performance changes over time.
 
 ## Project Files
-## Project Files & Structure
 * **[Superstore Sales Dataset.csv](./Superstore%20Sales%20Dataset.csv)** - The main raw dataset used for analysis.
 * **[Excel](./Excel)** - Data cleaning, preprocessing, and initial exploration sheets.
 * **[Power_Bi](./Power_Bi)** - Interactive Power BI dashboards (`.pbix`) and visual reports.
