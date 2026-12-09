@@ -43,14 +43,14 @@ graph LR
 * **Sales Growth (YoY / MoM):** Monitoring performance changes over time.
 
 ## Project Files
-## Project Files & Structure
-*  **`Dataset/`** - Contains the main raw dataset (`Superstore Sales Dataset.csv`).
-* **`Excel/`** - Data cleaning, preprocessing, and initial exploration sheets.
-* **`Power_BI/`** - Interactive Power BI dashboards (`.pbix`) and visual reports.
-* **`Python/`** - Jupyter Notebooks / scripts for exploratory data analysis (EDA).
-* **`SQL/`** - Database queries used for data validation and metric extraction.
-* **`Tableau/`** - Supplementary Tableau workbooks and visual sheets.
-* **`README.md`** - Complete project documentation, team roles, and work plan.
+* 📁 **`Dataset/`** - Contains the main raw dataset (`Superstore Sales Dataset.csv`).
+* 📁 **`Excel/`** - Data cleaning, preprocessing, and initial exploration sheets.
+* 📁 **`Power_BI/`** - Interactive Power BI dashboards (`.pbix`) and visual reports.
+* 📁 **`Python/`** - Jupyter Notebooks / scripts for exploratory data analysis (EDA).
+* 📁 **`SQL/`** - Database queries used for data validation and metric extraction.
+* 📁 **`Tableau/`** - Supplementary Tableau workbooks and visual sheets.
+* 📄 **`README.md`** - Complete project documentation, team roles, and work plan.
+
 
 
 ## Project Supervisor
